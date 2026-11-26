@@ -1,7 +1,7 @@
 ---
 name: Vega Lite Example Project
 tools: [Python, HTML, vega-lite]
-image: assets/pngs/graph.png
+image: assets/jpg/ufo.webp
 description: This is a "showcase" project that uses vega-lite for interactive viz!
 published: false
 custom_js:
