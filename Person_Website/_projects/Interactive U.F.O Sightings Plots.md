@@ -2,7 +2,7 @@
 name: "IS 445 Project: Interactive U.F.O Sightings Plot"
 tools: [Python, HTML, vega-lite, Altair]
 image: assets/jpg/ufo.webp
-description: This is a webpage to show U.F.O sightings within the U.S and around the country!
+description: This is a fun class project I did to show U.F.O sightings within the U.S and around the country!
 custom_js:
   - vega.min
   - vega-lite.min
